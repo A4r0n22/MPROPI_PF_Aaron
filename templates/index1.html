@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pàgina 1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estils/index1.css') }}">
+</head>
+<body>
+    <h1 id="titulo">Dades del país</h1>
+    <form method="POST" class="form-pais">
+        <label for="country" class="label-pais">Selecciona un país:</label>
+        <select name="country" id="country" class="select-pais" required>
+            <option value="">-- País --</option>
+            {% for c in countries %}
+                <option value="{{ c }}">{{ c }}</option>
+            {% endfor %}
+        </select>
+        <button type="submit" class="btn-submit">Veure dades</button>
+    </form>
+    {% if country_data %}
+    <h2 id="nom-pais">{{ country_data['Country'] }}</h2>
+    <ul class="datos-pais">
+        {% for key, value in country_data.items() %}
+            <li class="dato-item"><strong>{{ key }}:</strong> {{ value }}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    <a href="{{ url_for('index2') }}" class="link-pagina">Pàgina 2</a>
+</body>
+</html>

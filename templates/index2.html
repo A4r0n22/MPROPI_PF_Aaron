@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Pàgina 2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estils/index2.css') }}">
+</head>
+<body>
+    <h1 id="titulo">Filtrar països</h1>
+    <form method="POST" class="form-filtro">
+        <label for="variable" class="label-variable">Variable:</label>
+        <select name="variable" id="variable" class="select-variable" required>
+            <option value="">-- Variable --</option>
+            {% for v in variables %}
+                <option value="{{ v }}">{{ v }}</option>
+            {% endfor %}
+        </select>
+        <br><br>
+        <label for="min" class="label-min">Mínim:</label>
+        <input type="number" step="any" name="min" id="min" class="input-min" required>
+        <br><br>
+        <label for="max" class="label-max">Màxim:</label>
+        <input type="number" step="any" name="max" id="max" class="input-max" required>
+        <br><br>
+        <button type="submit" class="btn-filtrar">Filtrar</button>
+    </form>
+    {% if result_countries %}
+    <h2 id="resultados">Resultats:</h2>
+    <ul class="lista-resultados">
+        {% for c in result_countries %}
+            <li class="resultado-item">{{ c }}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    <a href="{{ url_for('index1') }}" class="link-pagina">Pàgina 1</a>
+    </body>
+    </html>

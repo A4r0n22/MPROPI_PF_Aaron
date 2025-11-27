@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url('../imatges/planeta.gif') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+#titulo {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    margin: 0;
+}
+
+.form-filtro {
+    text-align: center;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    width: 400px;
+    border-radius: 10px;
+}
+
+.label-variable, .label-min, .label-max {
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+.select-variable, .input-min, .input-max {
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+}
+
+.btn-filtrar {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 15px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-filtrar:hover {
+    background: #45a049;
+}
+
+#resultados {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.lista-resultados {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+    width: 500px;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.resultado-item {
+    padding: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.resultado-item:last-child {
+    border-bottom: none;
+}
+
+.link-pagina {
+    display: block;
+    text-align: center;
+    margin: 30px auto;
+    padding: 10px 20px;
+    width: 150px;
+    background: #2196F3;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.link-pagina:hover {
+    background: #0b7dda;
+}
